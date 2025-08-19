@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickFix - Your Affordable Plumbing Service</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>QuickFix</h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">
+                        Demos 
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#" class="dropdown-link">Service Demo</a></li>
+                        <li><a href="#" class="dropdown-link">Portfolio Demo</a></li>
+                        <li><a href="#" class="dropdown-link">Contact Demo</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">
+                        Essential Pages 
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#about" class="dropdown-link">About Us</a></li>
+                        <li><a href="#services" class="dropdown-link">Services</a></li>
+                        <li><a href="#testimonials" class="dropdown-link">Testimonials</a></li>
+                        <li><a href="#blog" class="dropdown-link">Blog</a></li>
+                        <li><a href="#contact" class="dropdown-link">Contact</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link cart-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="tel:+1234567890" class="nav-link phone-link">
+                        <i class="fas fa-phone"></i>
+                        Call Now: (123) 456-7890
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>Fast and Reliable</span>
+                </div>
+                <h1 class="hero-title">
+                    Your affordable 
+                    <span class="highlight">plumbing service</span>
+                </h1>
+                <p class="hero-description">
+                    We endeavor to comprehend what they're going through, what they need, 
+                    what their price tags are, and what means.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 394 598 4958</span>
+                        <small>Book a Free Visiting</small>
+                    </button>
+                    <button class="btn btn-secondary">
+                        <span>Check All Services</span>
+                        <i class="fas fa-arrow-right btn-icon"></i>
+                    </button>
+                </div>
+                <div class="hero-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-phone contact-icon"></i>
+                        <div class="contact-text">
+                            <span class="contact-label">Emergency Hotline</span>
+                            <span class="contact-value">(123) 456-7890</span>
+                        </div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Our Services</div>
+                <h2>Professional plumbing solutions for every need</h2>
+                <p>From emergency repairs to full installations, we've got you covered with expert service and competitive pricing.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Repair & Install">
+                        <div class="service-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Repair & Install</h3>
+                        <p>Expert repair and installation services for all your plumbing fixtures, pipes, and water systems.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Leak detection & repair</li>
+                            <li><i class="fas fa-check"></i> Fixture installation</li>
+                            <li><i class="fas fa-check"></i> Pipe replacement</li>
+                        </ul>
+                        <a href="#" class="service-link">
+                            Learn More 
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Commercial Plumbing">
+                        <div class="service-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Commercial Plumbing</h3>
+                        <p>Comprehensive plumbing solutions for businesses, offices, and commercial properties of all sizes.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Restaurant plumbing</li>
+                            <li><i class="fas fa-check"></i> Office maintenance</li>
+                            <li><i class="fas fa-check"></i> Industrial systems</li>
+                        </ul>
+                        <a href="#" class="service-link">
+                            Learn More 
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Residential Boiler">
+                        <div class="service-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Residential Boiler</h3>
+                        <p>Boiler installation, maintenance, and repair services to keep your home warm and comfortable.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Boiler installation</li>
+                            <li><i class="fas fa-check"></i> Annual maintenance</li>
+                            <li><i class="fas fa-check"></i> Emergency repairs</li>
+                        </ul>
+                        <a href="#" class="service-link">
+                            Learn More 
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="section-badge">About Our Team</div>
+                    <h2>15+ years of trusted plumbing expertise</h2>
+                    <p>Our team of certified professionals brings decades of experience to every job. We're committed to delivering exceptional service with the reliability and quality you can trust.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>24/7 Emergency Service</h4>
+                                <p>Available around the clock for urgent plumbing issues</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Licensed & Insured</h4>
+                                <p>Fully certified with comprehensive insurance coverage</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-thumbs-up"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Satisfaction Guarantee</h4>
+                                <p>100% satisfaction guaranteed on all our services</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary">
+                        <span>Meet Our Team</span>
+                        <i class="fas fa-arrow-right btn-icon"></i>
+                    </button>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="team-grid">
+                        <div class="team-member" data-aos="fade-up" data-aos-delay="100">
+                            <div class="member-image">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="John Smith">
+                                <div class="member-overlay">
+                                    <div class="social-links">
+                                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#"><i class="fab fa-twitter"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h4>John Smith</h4>
+                                <span>Lead Plumber</span>
+                                <p>15+ years experience</p>
+                            </div>
+                        </div>
+                        
+                        <div class="team-member" data-aos="fade-up" data-aos-delay="200">
+                            <div class="member-image">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Mike Johnson">
+                                <div class="member-overlay">
+                                    <div class="social-links">
+                                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#"><i class="fab fa-twitter"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                                <h4>Mike Johnson</h4>
+                                <span>Senior Technician</span>
+                                <p>12+ years experience</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-card">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="500">0</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="98">0</span>
+                            <span class="stat-label">% Customer Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Testimonials</div>
+                <h2>What our customers say</h2>
+                <p>Don't just take our word for it - hear from our satisfied customers about their experience with QuickFix.</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-header">
+                            <div class="customer-info">
+                                <div class="customer-avatar">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Sarah Wilson">
+                                </div>
+                                <div class="customer-details">
+                                    <h4>Sarah Wilson</h4>
+                                    <span>Homeowner</span>
+                                </div>
+                            </div>
+                            <div class="rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <blockquote>
+                            "Excellent service! They arrived quickly and fixed our emergency leak. The team was professional, knowledgeable, and the pricing was very reasonable. Highly recommend!"
+                        </blockquote>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="customer-info">
+                                <div class="customer-avatar">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Robert Chen">
+                                </div>
+                                <div class="customer-details">
+                                    <h4>Robert Chen</h4>
+                                    <span>Business Owner</span>
+                                </div>
+                            </div>
+                            <div class="rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <blockquote>
+                            "QuickFix installed our new boiler system perfectly. Great workmanship, fair pricing, and they completed the job on time. Professional service from start to finish."
+                        </blockquote>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="customer-info">
+                                <div class="customer-avatar">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Maria Rodriguez">
+                                </div>
+                                <div class="customer-details">
+                                    <h4>Maria Rodriguez</h4>
+                                    <span>Property Manager</span>
+                                </div>
+                            </div>
+                            <div class="rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <blockquote>
+                            "Reliable, punctual, and skilled. I've used them multiple times for different properties and I'm always satisfied with their work. My go-to plumbing service."
+                        </blockquote>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="slider-dots" id="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="slider-btn next-btn" id="next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Latest News</div>
+                <h2>Plumbing tips & insights</h2>
+                <p>Stay informed with our latest articles, tips, and industry insights to help you maintain your plumbing systems.</p>
+            </div>
+            
+            <div class="blog-grid">
+                <article class="blog-card featured" data-aos="fade-up" data-aos-delay="100">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Winter plumbing tips">
+                        <div class="blog-category">Tips</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">
+                                <i class="fas fa-calendar"></i>
+                                March 15, 2024
+                            </span>
+                            <span class="read-time">
+                                <i class="fas fa-clock"></i>
+                                5 min read
+                            </span>
+                        </div>
+                        <h3>Winter Plumbing Prevention Tips</h3>
+                        <p>Learn how to protect your pipes from freezing and prevent costly winter damage with these essential maintenance tips.</p>
+                        <a href="#" class="blog-link">
+                            Read Full Article
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Emergency plumbing">
+                        <div class="blog-category">Emergency</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">
+                                <i class="fas fa-calendar"></i>
+                                March 10, 2024
+                            </span>
+                            <span class="read-time">
+                                <i class="fas fa-clock"></i>
+                                3 min read
+                            </span>
+                        </div>
+                        <h3>When to Call Emergency Plumbing</h3>
+                        <p>Identify the signs that require immediate professional plumbing attention to prevent major damage.</p>
+                        <a href="#" class="blog-link">
+                            Read More
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Boiler maintenance">
+                        <div class="blog-category">Maintenance</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">
+                                <i class="fas fa-calendar"></i>
+                                March 5, 2024
+                            </span>
+                            <span class="read-time">
+                                <i class="fas fa-clock"></i>
+                                4 min read
+                            </span>
+                        </div>
+                        <h3>Annual Boiler Maintenance Guide</h3>
+                        <p>Keep your boiler running efficiently with these essential maintenance tips and schedules.</p>
+                        <a href="#" class="blog-link">
+                            Read More
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="blog-cta">
+                <button class="btn btn-outline">
+                    <span>View All Articles</span>
+                    <i class="fas fa-arrow-right btn-icon"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-text">
+                    <h2>Ready to fix your plumbing issues?</h2>
+                    <p>Get professional service from our experienced team. Available 24/7 for emergencies.</p>
+                </div>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary">
+                        <span>Book Service Now</span>
+                        <i class="fas fa-calendar btn-icon"></i>
+                    </button>
+                    <a href="tel:+1234567890" class="btn btn-secondary">
+                        <span>Call Emergency Line</span>
+                        <i class="fas fa-phone btn-icon"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section company-info">
+                    <div class="footer-logo">
+                        <h3>QuickFix</h3>
+                        <div class="logo-tagline">Plumbing Solutions</div>
+                    </div>
+                    <p>Your trusted local plumbing experts, available 24/7 for all your plumbing needs. Professional, reliable, and affordable.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Emergency Repairs</a></li>
+                        <li><a href="#">Drain Cleaning</a></li>
+                        <li><a href="#">Pipe Installation</a></li>
+                        <li><a href="#">Water Heater Service</a></li>
+                        <li><a href="#">Commercial Plumbing</a></li>
+                        <li><a href="#">Boiler Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section contact-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="contact-label">Emergency Line</span>
+                                <a href="tel:+1234567890">(123) 456-7890</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="contact-label">Email Us</span>
+                                <a href="mailto:info@quickfix.com">info@quickfix.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span>123 Main St, City, State 12345</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <span class="contact-label">Hours</span>
+                                <span>24/7 Emergency Service</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 QuickFix Plumbing. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
